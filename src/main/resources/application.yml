@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY:your-api-key}
+      chat:
+        options:
+          model: gpt-4o
+    mcp:
+      server:
+        name: weather-service
+        version: 1.0.0
+
+# 天气 API 配置
+weather:
+  api:
+    base-url: https://api.open-meteo.com
+    default-days: 3
